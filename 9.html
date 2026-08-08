@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Emoji Generator</title>
+    <style>
+      *{
+        margin:0px;
+        padding:0px;
+        box-sizing: border-box;
+      }
+      body{
+        display:flex;
+        flex-direction:column ;
+        gap:10px;
+        justify-content: center;
+        align-items: center;
+      }
+      .generate{
+        padding:10px;
+        background-color:rgba(0, 0, 255, 0.708);
+        color:white;
+        border: 1px solid gray;
+        border-radius: 8px;
+      }
+      .emoji{
+        font-size:80px;
+      }
+      .text{
+        font-size:80px;
+      }
+    </style>
+  </head>
+  <body>
+   <h1 class="emoji">😀</h1>
+   <h1 class="text">Happy</h1>
+   <button class="generate">Generate Emoji</button>
+    <script>
+      const emojis=[
+        {
+          emoji:"😀",
+          text:"Happy"
+        },
+        {
+          emoji:"😀",
+          text:"Laughing"
+        },
+        {
+          emoji:"😍",
+          text:"Love"
+        },
+        {
+          emoji:"😎",
+          text:"Cool"
+        },
+        {
+          emoji:"🥳",
+          text:"Party"
+        },
+        {
+          emoji:"😡",
+          text:"Angry"
+        },
+        {
+          emoji:"😭",
+          text:"sad"
+        },
+        {
+          emoji:"🤔",
+          text:"Thinking"
+        },
+        {
+          emoji:"😴",
+          text:"Sleepy"
+        },
+        {
+          emoji:"🔥",
+          text:"Fire"
+        }
+      ];
+      const emoji=document.querySelector(".emoji");
+      const text=document.querySelector(".text");
+      const button=document.querySelector(".generate");
+
+      button.addEventListener("click",()=>{
+        const randomNumber=Math.floor(Math.random()*emojis.length);
+        emoji.textContent=emojis[randomNumber].emoji;
+        text.textContent=emojis[randomNumber].text;
+       
+
+      });
+
+
+    </script>
+  </body>
+
+</html>
